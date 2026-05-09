@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amination</title>
+    <style>
+
+        @keyframes hello {
+            0%{left: 0px; top: 0px;}
+            25%{left: 200px; top: 0px;}
+            50%{left: 200px; top: 200px;}
+            75%{left: 0px; top: 200px;}
+            100%{left: 0px; top: 0px;}
+        }
+
+        .one{
+            width: 100px;
+            height: 100px;
+            background-color: brown;
+            position: relative;
+            animation-name: hello;
+            animation-duration: 2s;
+            animation-iteration-count: infinite;
+            animation-timing-function: linear;
+            animation-direction: alternate;
+        }
+
+        @keyframes up {
+            0%{left: 20px; top: 0px;}
+            25%{left: 500px; top: 50px;}
+            50%{left: 200px; top: 200px;}
+            75%{left: 0px; top: 200px;}
+            100%{left: 70px; top: 100px;}
+        }
+
+        .two{
+            width: 100px;
+            height: 100px;
+            background-color: rgb(243, 6, 176);
+            position: relative;
+            animation-name: up;
+            animation-duration: 2s;
+            animation-iteration-count: infinite;
+            animation-timing-function: linear;
+            animation-direction: alternate;
+        }
+
+
+    </style>
+</head>
+<body>
+    
+        <div class="one"></div>
+        <div class="two"></div>
+    
+</body>
+</html>
